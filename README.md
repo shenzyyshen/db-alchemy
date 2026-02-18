@@ -14,3 +14,19 @@ connection.execute(text("SELECT * FROM products"))
 # ORM approach
 session.query(Product).all()
 ```
+
+## Setup
+
+```bash
+pip install -r requirements.txt
+python product_db/product_manager.py
+```
+
+## Project Structure
+
+```
+db-alchemy/
+├── product_db/
+│   └── product_manager.py   # ORM setup: engine, base, session
+└── requirements.txt
+```
