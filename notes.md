@@ -10,3 +10,8 @@
 - Use `Column(Type)` to define fields: `Column(Integer)`, `Column(String)`, `Column(Float)`
 - `__tablename__` sets the table name in the database
 - SQLAlchemy creates the table automatically with `Base.metadata.create_all(engine)`
+
+## Session vs Connection
+- `session` is for ORM operations: `session.add()`, `session.query()`, `session.commit()`
+- `connection` (from `engine.connect()`) is for raw SQL with `text()`
+- Sessions track object state and support rollback; connections are more direct
