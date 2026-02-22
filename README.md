@@ -30,3 +30,10 @@ db-alchemy/
 │   └── product_manager.py   # ORM setup: engine, base, session
 └── requirements.txt
 ```
+
+## Key Learnings
+
+- The difference between raw SQL (`text()`) and the ORM layer
+- How `declarative_base()`, `Column`, and `sessionmaker` work together
+- Why sessions are used for ORM vs direct connections for raw SQL
+- SQLAlchemy handles table creation, type mapping, and query building
